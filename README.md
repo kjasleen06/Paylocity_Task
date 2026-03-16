@@ -9,26 +9,30 @@ The project uses **Playwright** with **TypeScript** and follows a **Page Object 
 ---
 
 ## Project Structure
+
+```text
 BENEFITSDASHBOARDPROJECT
 │
 ├─ package.json
 ├─ playwright.config.ts
 │
 ├─ pages
-│ ├─ BenefitsDashboardPage.ts # Employee dashboard POM
-│ ├─ LoginPage.ts # Login POM
+│  ├─ BenefitsDashboardPage.ts    # Employee dashboard POM
+│  └─ LoginPage.ts                # Login POM
 │
 ├─ tests
-│ ├─ api
-│ │ └─ employeeApi.spec.ts # API CRUD tests
-│ └─ ui
-│ ├─ employeeDashboard.spec.ts # Employee Dashboard UI CRUD tests
-│ └─ fixture.ts # Playwright fixtures (login, dashboard setup)
+│  ├─ api
+│  │  └─ employeeApi.spec.ts      # API CRUD tests
+│  │
+│  └─ ui
+│     ├─ employeeDashboard.spec.ts # Employee Dashboard UI CRUD tests
+│     └─ fixture.ts                # Playwright fixtures (login, dashboard setup)
 │
 ├─ utils
-│ ├─ calculations.ts # Payroll calculation utilities
-│ ├─ helper.ts # Random data generation
-│ ├─ testData.ts # Test users and sample data
+│  ├─ calculations.ts             # Payroll calculation utilities
+│  ├─ helper.ts                   # Random data generation
+│  └─ testData.ts                 # Test users and sample data
+```
 
 ---
 
@@ -78,31 +82,33 @@ Contains:
 
 ## Setup Instructions
 
-1. Install dependencies
-    npm install
+1. Install dependencies:
 
-2. Install Playwright browsers
-    npx playwright install
+```bash
+npm install
 
+2. Install Playwright browsers:
+npx playwright install
 
 Running Tests
 
 Run all tests
-    npx playwright test
+npx playwright test
 
 Run API tests only
-    npx playwright test tests/api
+npx playwright test tests/api
+
+Run UI test
+npx playwright test tests/ui/employeeDashboard.spec.ts
+
+Run API test
+npx playwright test tests/api/employeeApi.spec.ts
 
 
--Run UI test
-    npx playwright test tests/ui/employeeDashboard.spec.ts
+View Test Report
 
--Run API test
-    npx playwright test tests/api/employeeApi.spec.ts
-
--View Test Report
 Playwright generates an HTML report automatically.
-    npx playwright show-report
+npx playwright show-report
 
--Report location:
-    playwright-report/index.html
+Report location:
+playwright-report/index.html

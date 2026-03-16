@@ -17,21 +17,21 @@ BENEFITSDASHBOARDPROJECT
 ├─ playwright.config.ts
 │
 ├─ pages
-│  ├─ BenefitsDashboardPage.ts    # Employee dashboard POM
-│  └─ LoginPage.ts                # Login POM
+│  ├─ BenefitsDashboardPage.ts    
+│  └─ LoginPage.ts                
 │
 ├─ tests
 │  ├─ api
-│  │  └─ employeeApi.spec.ts      # API CRUD tests
+│  │  └─ employeeApi.spec.ts      
 │  │
 │  └─ ui
-│     ├─ employeeDashboard.spec.ts # Employee Dashboard UI CRUD tests
-│     └─ fixture.ts                # Playwright fixtures (login, dashboard setup)
+│     ├─ employeeDashboard.spec.ts 
+│     └─ fixture.ts                
 │
 ├─ utils
-│  ├─ calculations.ts             # Payroll calculation utilities
-│  ├─ helper.ts                   # Random data generation
-│  └─ testData.ts                 # Test users and sample data
+│  ├─ calculations.ts            
+│  ├─ helper.ts                  
+│  └─ testData.ts                 
 ```
 
 ---
@@ -83,32 +83,30 @@ Contains:
 ## Setup Instructions
 
 1. Install dependencies:
-
-```bash
 npm install
 
 2. Install Playwright browsers:
 npx playwright install
 
-Running Tests
+## Running Tests
 
-Run all tests
+### Run all tests
 npx playwright test
 
-Run API tests only
+### Run API tests only
 npx playwright test tests/api
 
-Run UI test
+### Run UI test
 npx playwright test tests/ui/employeeDashboard.spec.ts
 
-Run API test
+### Run API test
 npx playwright test tests/api/employeeApi.spec.ts
 
 
-View Test Report
+## View Test Report
 
-Playwright generates an HTML report automatically.
+### Playwright generates an HTML report automatically.
 npx playwright show-report
 
-Report location:
+### Report location:
 playwright-report/index.html
